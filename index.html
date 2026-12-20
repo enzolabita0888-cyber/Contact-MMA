@@ -110,7 +110,7 @@ footer b{letter-spacing:.3em;font-weight:600;color:rgba(255,247,238,.7)}
           <div class="tick">✓</div>
           <h2>C’est <em>envoyé</em> !</h2>
           <p class="sub">Ton guide est prêt. Garde-le sous la main avant ta prochaine signature.</p>
-          <a class="btn" id="dl" href="Les_contrats_dans_la_musique_MMA.pdf" download>Télécharger le guide (PDF)</a>
+          <a class="btn" id="dl" href="Les%20contrats%20dans%20la%20musique%20MMA.pdf" download>Télécharger le guide (PDF)</a>
         </div>
         <p class="fine">Aucun spam. Désinscription en un clic.</p>
       </div>
@@ -127,8 +127,8 @@ footer b{letter-spacing:.3em;font-weight:600;color:rgba(255,247,238,.7)}
 
 <script>
 const CONFIG = {
-  endpoint: "", // URL du Worker Cloudflare (voir worker.js)
-  pdf: "Les_contrats_dans_la_musique_MMA.pdf"
+  endpoint: "https://mmacontacts.enzolabitapro.workers.dev/", // URL du Worker Cloudflare (voir worker.js)
+  pdf: "Les%20contrats%20dans%20la%20musique%20MMA.pdf"
 };
 const $ = id => document.getElementById(id);
 $('submitBtn').addEventListener('click', async () => {
